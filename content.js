@@ -39,7 +39,7 @@ function addFreediumButtonIfNeeded() {
       btn.style.fontSize = '16px';
       btn.style.cursor = 'pointer';
       btn.onclick = () => {
-        window.open('https://freedium.cfd/' + window.location.href, '_blank');
+        window.open('https://freedium-mirror.cfd/' + window.location.href, '_blank');
       };
       targetDiv.parentNode.insertBefore(btn, targetDiv.nextSibling);
     } else if (targetH2) {
@@ -55,7 +55,7 @@ function addFreediumButtonIfNeeded() {
       btn.style.fontSize = '16px';
       btn.style.cursor = 'pointer';
       btn.onclick = () => {
-        window.open('https://freedium.cfd/' + window.location.href, '_blank');
+        window.open('https://freedium-mirror.cfd/' + window.location.href, '_blank');
       };
       targetH2.parentNode.insertBefore(btn, targetH2.nextSibling);
     }
