@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Freedium Redirector",
-  "version": "1.0",
-  "description": "Redirects Medium.com links to Freedium.cfd",
+  "version": "1.1",
+  "description": "Redirects Medium.com links to Freedium-mirror.cfd",
   "permissions": ["webNavigation"],
   "host_permissions": ["*://*.medium.com/*", "<all_urls>"],
   "content_scripts": [

@@ -1,7 +1,7 @@
 
 # Freedium Redirector Chrome/Firefox Extension (English)
 
-This browser extension allows you to easily read Medium.com articles via Freedium.cfd.
+This browser extension allows you to easily read Medium.com articles via Freedium-mirror.cfd.
 
 ## Features
 
@@ -41,7 +41,7 @@ a "Read it via Freedium" button will appear right below the message. Click the b
 
 # Freedium Redirector Chrome/Firefox Extension
 
-Bu tarayıcı eklentisi, Medium.com veya Medium altyapısını kullanan sitelerdeki yazıları otomatik olarak Freedium.cfd üzerinden açmanızı sağlar.
+Bu tarayıcı eklentisi, Medium.com veya Medium altyapısını kullanan sitelerdeki yazıları otomatik olarak Freedium-mirror.cfd üzerinden açmanızı sağlar.
 
 ## Özellikler
 
